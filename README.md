@@ -157,3 +157,7 @@ npx prisma validate
 # apply existing migrations without creating new ones, use:
 npx prisma migrate deploy
 ```
+
+## License
+
+This project is licensed under the MITNC-1.0 (MIT + NO CLAUDE) license. See [LICENSE](LICENSE) for details.
